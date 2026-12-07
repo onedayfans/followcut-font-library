@@ -640,5 +640,113 @@
     "sha256": "40876902a7ce25268ab710ad8fe6e2b63bc002aa4b68d22fd45fc1243726ced5",
     "licenseEvidence": "licenses/lxgwzhenkai.txt",
     "releaseStatus": "unmodified upstream font; original license notice preserved"
+  },
+  {
+    "id": "mantousans",
+    "displayName": "饅頭黑體",
+    "categories": [
+      "繁體中文"
+    ],
+    "source": "https://raw.githubusercontent.com/mant0u0/MantouSans/826e7a941f3b722033bad786db364287dee55780/Font/MantouSans-Regular.ttf",
+    "sourceBytes": 2747592,
+    "license": "OFL-1.1",
+    "status": "official source and license verified 2026-12-07",
+    "asset": "fonts/mantousans.ttf",
+    "bytes": 1375156,
+    "sha256": "be77250aea96f38172fb996a92d4bfe467709f356707b9e995216e2b1a54c5db",
+    "licenseEvidence": "licenses/mantousans.txt",
+    "releaseStatus": "OFL subset with neutral internal name; upstream copyright and license notice included",
+    "release": "v1.1.0",
+    "glyphCoverage": 5405
+  },
+  {
+    "id": "maokenassortedtc",
+    "displayName": "貓啃什錦黑",
+    "categories": [
+      "繁體中文"
+    ],
+    "source": "https://raw.githubusercontent.com/Skr-ZERO/MaokenAssortedSans-TC/865bffaa9d8df8cc22a43852c1d9bb12d99e29df/MaokenAssortedSans-TC.ttf",
+    "sourceBytes": 12775468,
+    "license": "OFL-1.1",
+    "status": "official source and license verified 2026-12-07",
+    "asset": "fonts/maokenassortedtc.ttf",
+    "bytes": 2058532,
+    "sha256": "2f54eef7d919fb813fbd376d4b1e44d9e7cd34a360608f99b8beb4067ec6b0c2",
+    "licenseEvidence": "licenses/maokenassortedtc.txt",
+    "releaseStatus": "OFL subset with neutral internal name; upstream copyright and license notice included",
+    "release": "v1.1.0",
+    "glyphCoverage": 5704
+  },
+  {
+    "id": "gensekigothic",
+    "displayName": "源石黑體 H",
+    "categories": [
+      "繁體中文"
+    ],
+    "source": "https://raw.githubusercontent.com/ButTaiwan/genseki-font/a262f8b764078353bbfa4f1124c46dd585594601/otf/TW/GenSekiGothic2TW-H.otf",
+    "sourceBytes": 14691360,
+    "license": "OFL-1.1",
+    "status": "official source and license verified 2026-12-07",
+    "asset": "fonts/gensekigothic.otf",
+    "bytes": 2001168,
+    "sha256": "2ecc2161b01fcd9fbe21d54fbb8c7e4b4f652d59ef93171137da3a9f91468f06",
+    "licenseEvidence": "licenses/gensekigothic.txt",
+    "releaseStatus": "OFL subset with neutral internal name; upstream copyright and license notice included",
+    "release": "v1.1.0",
+    "glyphCoverage": 5405
+  },
+  {
+    "id": "sweisugar",
+    "displayName": "獅尾加糖宋體 Black",
+    "categories": [
+      "繁體中文"
+    ],
+    "source": "https://raw.githubusercontent.com/max32002/swei-sugar/0d0a9e1146d44d3d18ace54055e328a814dc49ef/CJK%20TC/SweiSugarCJKtc-Black.ttf",
+    "sourceBytes": 29001120,
+    "license": "OFL-1.1",
+    "status": "official source and license verified 2026-12-07",
+    "asset": "fonts/sweisugar.ttf",
+    "bytes": 3596988,
+    "sha256": "a7a54083316fe3d4c2f3cd3021d8a4047abb65f5b9419e4bcf51fddac083e4a4",
+    "licenseEvidence": "licenses/sweisugar.txt",
+    "releaseStatus": "OFL subset with neutral internal name; upstream copyright and license notice included",
+    "release": "v1.1.0",
+    "glyphCoverage": 5444
+  },
+  {
+    "id": "wdxllubrifont",
+    "displayName": "WD-XL 滑油字",
+    "categories": [
+      "繁體中文"
+    ],
+    "source": "https://raw.githubusercontent.com/google/fonts/8b0a1d0f5983c89bc2b93f1b5fb55f9e252744b5/ofl/wdxllubrifonttc/WDXLLubrifontTC-Regular.ttf",
+    "sourceBytes": 10345168,
+    "license": "OFL-1.1",
+    "status": "official source and license verified 2026-12-07",
+    "asset": "fonts/wdxllubrifont.ttf",
+    "bytes": 5326460,
+    "sha256": "7a94876e14963d20c9f35916b21e2e575a89ba4557452d801f6d9894149c74a7",
+    "licenseEvidence": "licenses/wdxllubrifont.txt",
+    "releaseStatus": "OFL subset with neutral internal name; upstream copyright and license notice included",
+    "release": "v1.1.0",
+    "glyphCoverage": 5343
+  },
+  {
+    "id": "lineseedtw",
+    "displayName": "LINE Seed TW ExtraBold",
+    "categories": [
+      "繁體中文"
+    ],
+    "source": "https://seed.line.me/src/images/fonts/LINE_Seed_TW.zip (LINE Seed TW_ver02/TTF/LINESeedTW_TTF_Eb.ttf)",
+    "sourceBytes": 6302960,
+    "license": "OFL-1.1",
+    "status": "official source and license verified 2026-12-07",
+    "asset": "fonts/lineseedtw.ttf",
+    "bytes": 2119744,
+    "sha256": "3c3d9634c1feedf5f4b5aaec7dbfd383ed881722d61d844aec50e84f89ab45db",
+    "licenseEvidence": "licenses/lineseedtw.txt",
+    "releaseStatus": "OFL subset with neutral internal name; upstream copyright and license notice included",
+    "release": "v1.1.0",
+    "glyphCoverage": 5102
   }
 ]
